@@ -8,7 +8,7 @@ This Power BI project analyzes **Blinkit’s sales, customer behavior, and inven
 
 ## 🎯 Objectives
 
-* Track total revenue and weekly growth
+* Track total revenue 
 * Analyze top-selling products and categories
 * Understand customer order patterns and feedback
 * Monitor stock value and low-stock alerts
@@ -30,7 +30,6 @@ This Power BI project analyzes **Blinkit’s sales, customer behavior, and inven
 * Sales by Category & Product
 * Customer Order Frequency
 * Inventory Value & Stockouts
-* Weekly Revenue Comparison
 
 ---
 
