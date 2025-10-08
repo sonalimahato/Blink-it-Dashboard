@@ -36,10 +36,10 @@ This Power BI project analyzes **Blinkit’s sales, customer behavior, and inven
 
 ## 📷 Screenshots
 
-![Home Dashboard](![homepage ss](https://github.com/user-attachments/assets/2227a018-cffa-4849-b6e9-f19af77ce6ce))
-![Sales Analysis](![sales analysis ss](https://github.com/user-attachments/assets/d6c0462f-835d-4458-b575-27d97a6f8737))
-![Customer & Feedback Analysis](![customer ss](https://github.com/user-attachments/assets/4a4b58b1-118f-47c3-9601-75355c290cad))
-![Inventory Analysis](![inventory ss](https://github.com/user-attachments/assets/f1281d91-d044-498a-8b1a-24c470d279a5))
+![Home Dashboard](https://github.com/user-attachments/assets/2227a018-cffa-4849-b6e9-f19af77ce6ce)
+![Sales Analysis](https://github.com/user-attachments/assets/d6c0462f-835d-4458-b575-27d97a6f8737)
+![Customer & Feedback Analysis](https://github.com/user-attachments/assets/4a4b58b1-118f-47c3-9601-75355c290cad)
+![Inventory Analysis](https://github.com/user-attachments/assets/f1281d91-d044-498a-8b1a-24c470d279a5)
 
 ---
 
