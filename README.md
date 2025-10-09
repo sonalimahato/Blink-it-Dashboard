@@ -45,7 +45,6 @@ This Power BI project analyzes **Blinkit’s sales, customer behavior, and inven
 ## 💡 Key Insights
 
 * Beverages & Dairy drive the highest revenue
-* 15% increase in weekly revenue
 * 20% of customers contribute to 60% of total orders
 
 ---
